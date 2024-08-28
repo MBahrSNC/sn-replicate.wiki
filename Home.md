@@ -6,4 +6,4 @@ On top of continuous development I plan on expanding this wiki out to contain AI
 
 If you are interested in contributing to the application, please fork the project and create a pull request.  
 
-If you are interested in contributing to the wiki, please email me@miike.ai
+If you are interested in contributing to the wiki, please email mbahr.snc@gmail.com
