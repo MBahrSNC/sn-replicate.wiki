@@ -6,4 +6,4 @@ On top of continuous development I plan on expanding this wiki out to contain AI
 
 If you are interested in contributing to the application, please fork the project and create a pull request.  
 
-If you are interested in contributing to the wiki, please DM me at [Mike Bahr](www.linkedin.com/in/michaelbahr)
+If you are interested in contributing to the wiki, please DM me at [Mike Bahr](https://www.linkedin.com/in/michaelbahr)
